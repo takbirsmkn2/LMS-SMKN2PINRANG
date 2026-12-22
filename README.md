@@ -1,0 +1,2 @@
+# LMS-SMKN2PINRANG
+Education
